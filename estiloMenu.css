@@ -1,0 +1,60 @@
+
+
+
+/*responsive menu*/
+.empresa-nombre {
+    font-size: 1.5rem;
+}
+
+.empresa-descripcion {
+    font-size: 1rem;
+}
+
+.logo-reducido {
+    width: 80px; /* Reduce el ancho del logo */
+    height: 100px; /* Reduce el alto del logo */
+    object-fit: contain; /* Mantiene la proporción del logo */
+}
+
+
+/* Estilos adaptativos para pantallas pequeñas */
+@media (max-width: 768px) {
+    .empresa-nombre {
+        font-size: 1.2rem; /* Reduce el tamaño del nombre */
+    }
+
+    .empresa-descripcion {
+        font-size: 0.9rem; /* Reduce el tamaño de la descripción */
+    }
+}
+
+/* Estilos para pantallas muy pequeñas (teléfonos) */
+@media (max-width: 576px) {
+    
+    .empresa-nombre {
+        font-size: 02rem; /* Reduce aún más el tamaño */
+     }
+    
+ 
+     .empresa-descripcion {
+         font-size: 0.7rem; /* Reduce aún más el tamaño */
+     }
+ 
+     .logo-reducido {
+         width: 60px; /* Tamaño aún más pequeño en móviles */
+         height: 80px;
+     }
+ 
+}
+
+
+/*transicion del menu*/
+.menu-link {
+    color: white !important;
+    font-size: 1.2rem;
+    text-decoration: none;
+}
+
+.menu-link:hover {
+    color: rgb(54, 238, 54) !important;
+}

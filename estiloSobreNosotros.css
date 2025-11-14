@@ -1,0 +1,287 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  
+    text-transform: none;
+   }   
+
+   body {
+       font-family: Arial, sans-serif;
+       margin: 0;
+       padding: 0;
+       line-height: 1.6;
+       color: #333;
+       background: #ffffff;
+      /* background: url('https://soluserhn.com/wp-content/uploads/2024/01/esta-es-forma-correcta-reciclar-toner-cartuchos-impresora-scaled.webp') no-repeat center center fixed;*/
+       background-size: cover;
+   }
+
+   /* Header */
+   .header {
+
+       
+       /*background: rgba(2, 180, 85, 0.697);*/
+       color: #030000;
+       padding: 1rem 0;
+       text-align: center;
+       justify-content: center;
+       
+      
+   }
+   
+
+   .header h1 {
+       position: relative; /* Asegura que el texto esté encima del overlay */
+      
+       font-size: 2.2rem;
+       text-align: center;
+       margin: 0;
+   }
+
+   /* Sección sobre nosotros */
+   .about-us {
+       background: rgba(255, 255, 255, 0.9); 
+       margin: 2rem auto;
+       padding: 2rem;
+       max-width: 800px;
+       border-radius: 8px;
+       box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+   }
+   
+   .about-us h2 {
+       text-align: center;
+       margin-bottom: 1rem;
+       color: #333;
+   }
+
+   .about-us p {
+       text-align: justify;
+       font-size: 1.2rem;
+   }
+/*imagen slide de fondo*/
+.image-placeholder {
+    position: relative; /* Necesario para el pseudo-elemento ::before */
+
+    width: 100%;
+    height: 350px;
+    background: url('imagenes/canon\ 1920\ x\ 1080p.jpg');
+    background-attachment: fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+    overflow: hidden; /* Evita que ::before se salga de los bordes */
+} 
+
+.image-placeholder::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)); /* Degradado negro semitransparente */
+    z-index: 1;
+}
+
+.image-placeholder h1 {
+   position: relative; /* Asegura que el texto esté encima del overlay */
+   z-index: 2;
+   font-size: 2rem;
+   text-align: center;
+   margin: 0;
+}
+
+@media (max-width: 768px) { /* Ajusta el ancho según tus necesidades */
+    .image-placeholder  {
+        background-attachment: scroll;
+    }  
+    
+    
+}
+
+
+    
+
+/*contenedor de quienes somos?*/
+.company-description2 {
+       display: flex;
+       justify-content: space-between;
+       align-items: center;
+       background: rgba(254, 254, 254, 0.9);
+       /*background: rgba(72, 213, 79, 0.9);*/
+       margin: 2rem auto;
+       padding: 2rem;
+       margin-left: 40px;
+       max-width: 1200px;
+       border-radius: 8px;
+       box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+       text-align: justify;
+}
+.company-description2 div {
+    flex: 2; /* El texto ocupa el 66% del espacio */
+    padding: 30px;
+  }
+
+  .company-description2 img {
+    max-width: 100%; /* La imagen ocupa el 33% del espacio */
+    height: 300px;
+    padding: 10px;
+  }
+
+
+.company-description2 h1 { 
+color: #000000;
+font-size: 2rem;
+
+}
+
+.company-description2 h2 { 
+    color: #000000;
+    font-size: 1.2rem;
+    
+    }
+
+.company-description2 p{
+color: #000000;
+text-transform: none;
+
+}
+@media (max-width: 768px) { /* Ajusta el ancho según tus necesidades */
+.company-description2 {
+ flex-direction: column;
+ margin-left: 0;    
+ padding: 0;
+
+}  
+
+.company-description2 h1{
+   text-align: center;           
+}  
+
+.company-description2 p{
+    text-align: justify;           
+ } 
+ 
+
+
+}
+
+/*contenedor que nos hace diferentes?*/
+.company-description {
+display: flex;
+justify-content: space-between;
+align-items: center;
+       background: rgba(254, 254, 254, 0.9);
+       /*background: rgba(72, 213, 79, 0.9);*/
+       margin: 2rem auto;
+       padding: 2rem;
+       max-width: 1200px;
+       border-radius: 8px;
+       box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+       text-align: justify;
+       
+}
+.company-description p{
+    text-align: justify;           
+ }  
+
+.company-description div {
+flex: 2; /* El texto ocupa el 66% del espacio */
+padding: 30px;
+}
+
+
+.company-description img {
+max-width: 100%; /* La imagen ocupa el 33% del espacio */
+height: 300px;
+padding: 10px;
+}
+@media (max-width: 1019px) { /* Ajusta el ancho según tus necesidades */
+.company-description {
+  
+ flex-direction: column;
+ padding: 0;
+   
+}  
+.company-description p{
+   text-align: justify;           
+}  
+.company-description h1{
+   text-align: center;           
+}  
+.company-description ul{
+    text-align: justify;           
+ }  
+
+
+.company-description img {
+  max-width: 360px;
+   height: 360px;
+   align-items: center;
+}  
+
+
+}
+
+/*ex*/
+   .difference {
+       display: flex;
+       justify-content: space-between;
+       font-family: Arial, sans-serif; /* Mantener misma fuente que "Quiénes Somos" */
+       text-align: justify;
+       font-size: 1.2rem;
+       
+       
+   }
+   .difference img {
+        width: 100%;
+        height: 500px;
+        padding: 40px
+   }
+
+   @media (max-width: 1019px) { /* Ajusta el ancho según tus necesidades */
+    .difference {
+       
+      flex-direction: column;
+     }  
+
+     .difference img {
+       max-width: auto;
+        height: 450px;
+        padding: 10px;
+        align-items: center;
+     }  
+
+   }
+   .difference ul {
+       font-family: Arial, sans-serif; /* Mantener misma fuente que "Quiénes Somos" */
+       text-align: justify;
+       font-size: 1.2rem;
+       
+   }
+
+   .difference, .mission-vision {
+       font-family: Arial, sans-serif; /* Mantener misma fuente que "Quiénes Somos" */
+       background: rgba(255, 255, 255, 0.9);
+       margin: 2rem auto;
+       padding: 2rem;
+       max-width: 1000px;
+       border-radius: 8px;
+       box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      
+   }
+   .difference p, .mission-vision p {
+        /* Mantener misma fuente que "Quiénes Somos" */
+       text-align: justify;
+       margin-bottom: 25px;
+       
+   }
+
+   .difference h2, .mission-vision h2 {
+       text-align: center;
+       color: #000000;
+        font-size: 2rem;
+   }

@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos Y Servicios</title>
+    <link rel="stylesheet" href="estiloPS.css">
+    <link rel="stylesheet" href="estiloMenu.css">
+    <link rel="stylesheet" href="estiloFooter.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css">
+    <link rel="icon" type="image/png" href="imagenes/favicon-32x32.png">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+
+   
+</head>
+<body>
+ <!--style="width: 100px; height: 120px;"-->
+
+  <nav class="navbar navbar-expand-lg navbar-light text-white" style="background-image: url('imagenes/FONDITO.png'); background-size: cover; padding: 15px 20px;">
+    <div class="d-flex flex-column align-items-center align-items-lg-start">
+        <div class="d-flex align-items-center">
+            <img src="imagenes/logo soluser.png" alt="Logo de SiguaCell"  class="logo-reducido">
+            <div class="ml-3 text-center text-lg-left">
+                <a class="navbar-brand text-white mb-0 empresa-nombre" href="#" style="font-weight: bold;">Soluciones y Servicios HN</a>
+                <p class="text-white mb-0 empresa-descripcion">Tenemos todo lo que buscas y necesitas!</p>
+            </div>
+        </div>
+    </div>
+    <button class="navbar-toggler text-white" type="button" data-toggle="collapse" 
+        data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" 
+        aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+            <li class="nav-item active">
+                <a class="nav-link menu-link" href="index.html">Inicio</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link menu-link" href="Sobrenosotros.html">Sobre Nosotros</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link menu-link" href="ProductosServicios.html">Productos y Servicios</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link menu-link" href="contactanos.html">Contactanos</a>
+            </li>
+        </ul>
+    </div>
+  </nav>
+
+  <section  class="py-4 bg-light">
+    <div class="container-lg">
+        <div class="text-center ">
+            <h2 class="text-center  text-muted">¿Que Necesitas?</h2>
+            <p class="lead text-muted">Recuerda contactarnos mediante nuestra pagina de contactanos</p>
+             <!-- <p class="lead text-muted">Nuestros Productos</p> -->
+        </div>       
+    </div>
+  </section>
+
+  <div class="text-center py-4">
+    <a href="#Productos" class="btn btn-success btn-lg mx-2">Productos</a>
+    <a href="#Servicios" class="btn btn-success btn-lg mx-2">Servicios</a>
+    
+</div>
+<section id="carrusel">
+    <div class="container-lg">
+        <div class="row justify-content-center">
+            <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="4" aria-label="Slide 5"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="5" aria-label="Slide 6"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="imagenes/carrusel/mejores-laptops-jpg.webp" class="d-block w-100" alt="imagen-1">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="imagenes/carrusel/impresora-toners.jpg" class="d-block w-100" alt="imagen-2">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="imagenes/carrusel/KIT2_IP_POE.jpg" class="d-block w-100" alt="imagen-3">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="imagenes/carrusel/drone.jpg" class="d-block w-100" alt="imagen-4">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="imagenes/carrusel/racks.png" class="d-block w-100" alt="imagen-5">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="imagenes/carrusel/laptop-elegante-moderna-pantalla-alta-resolucion-perfecta-exhibir-diseno-digital_882954-41201.avif" class="d-block w-100" alt="imagen-6">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Siguiente</span>
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Secciones adicionales -->
+<section id="Productos" class="py-5 bg-light">
+    <div class="container-lg">
+        <div class="text-center">
+            <h2 class="text-center">Productos</h2><br>
+            <p class="lead text-muted">Nuestros Productos</p>
+        </div>       
+    </div>
+    
+      <div class="margen row my-5 align-items-stretch justify-content-center">
+
+        <div class="col-md-7 col-xl-3">
+            <div class="card">
+                <div class="card-body justify-content py-4">
+                    <center><h4 class="card-tittle">Equipo de Impresión</h4></center>                  
+                    <ul>
+                        <li>-Equipos de Impresión Láser e Inkjet <br></li>
+                        <li>-Equipos de impresión de etiquetas <br></li>
+                        <li>-Escáner cama plana y escáner aéreos <br></li>
+                        <li>-Partes y Suministros (toners, tintas, etc.) <br></li>
+                        <li>-Softwares de administración de costos <br></li>
+                        <li>-Renta y venta de equipos de impresión</li>
+                    </ul>
+                    <img src="imagenes/Teaser-Phaser-969x686.jpg" class="img-fluid" alt="impre">
+                </div>
+            </div>
+        </div>
+       
+        <!--<div class="col-8 col-lg-4 col-xl-3"> -->
+        
+        <div class="col-md-7 col-xl-3">
+            <div class="card">
+                <div class="card-body py-4">
+                    <center><h4 class="card-tittle">Equipo de Cómputo</h4> </center>                  
+                    <ul>
+                        <li>-Laptop, desktop & tablet <br></li>
+                        <li>-Servidores de torre y rack <br></li>
+                        <li>-Almacenamiento masivo, SAN y NAS <br></li>
+                        <li>-Periféricos: (mouse, teclados, auriculares, cámaras, memorias,etc.) </li>
+                    </ul>
+                    <img src="imagenes/desktop-gaming.jpg" class="img-fluid" alt="">
+                </div>
+            </div>
+        </div>
+        <div class="col-md-7 col-xl-3">
+            <div class="card">
+                <div class="card-body  py-4">
+                    <center><h4 class="card-tittle">Seguridad Perimetral y Control de Acceso</h4></center>                  
+                    <ul>
+                        <li>-Cámara para interiores y exteriores <br></li>
+                        <li>-Sistema de grabación, DVR & NVR <br></li>
+                        <li>-Biométricos y control de acceso <br></li>
+                        <li>-Detectores de metales <br></li>
+                        <li>-Alarmas de seguridad, video portero,etc.</li>  
+                    </ul>
+                    <img src="imagenes/hikvision-family.jpg" class="img-fluid" alt="">
+                </div>
+            </div>
+        </div>
+        <div class="col-md-7 col-xl-3">
+            <div class="card">
+                <div class="card-body text-center py-4">
+                    <h4 class="card-tittle">Aires Acondicionados</h4>
+                    <p>Ofrecemos comercializacion, mantenimiento y reparacion de aires acondicionados</p>
+                    <img src="imagenes/aire pag wordpress.jpg" class="img-fluid" alt="">
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-7 col-xl-3">
+            <div class="card">
+                <div class="card-body py-4">
+                    <center><h4 class="card-tittle">Redes e Infraestructura</h4> </center>                  
+                    <ul>
+                        <li>-Router, Access point y Switchs <br></li>
+                        <li>-Patch panel, Bandejas, etc <br></li>
+                        <li>-Cable de red, jack, cajas, etc. <br></li>
+                        <li>-Rack y Herrajes <br></li>
+                        <li>-Herramientas</li>
+                    </ul>
+                    <img src="imagenes/Redes-web-768x768-1.png" class="img-fluid" alt="">
+                </div>
+            </div>
+        </div>
+        <div class="col-md-7 col-xl-3">
+            <div class="card">
+                <div class="card-body justify-content py-4">
+                    <center><h4 class="card-tittle">Fotografïa, Audio y Video</h4></center>                  
+                    <ul>
+                        <li>-Cámara de fotográfica profesional <br></li>
+                        <li>-Cámaras trampa y cámaras web <br></li>
+                        <li>-Drones y sus accesorios <br></li>
+                        <li>-Cableado multimedia y accesorios <br></li>
+                        <li>-Micrófonos de alta fidelidad <br></li>
+                        <li>-Sistemas de audio y Bocinas</li>
+                    </ul>
+                    <img src="imagenes/fotosaudio.jpeg" class="img-fluid" alt="impre">
+                </div>
+            </div>
+        </div>
+        <div class="col-md-7 col-xl-3">
+            <div class="card">
+                <div class="card-body  py-4">
+                    <center><h4 class="card-tittle">Protección Eléctrica</h4></center>                  
+                    <ul>
+                        <li>-Reguladores, UPS, PDU <br></li>
+                        <li>-Regletas y tomas inteligentes <br></li>
+                        <li>-Transformadores e inversores <br></li>
+                        <li>-Controladores inteligentes <br></li>
+                        <li>-Distribución de energía</li>  
+                    </ul>
+                    <img src="imagenes/ups.webp" class="img-fluid" alt="">
+                </div>
+            </div>
+        </div>
+        <div class="col-md-7 col-xl-3">
+            <div class="card">
+                <div class="card-body py-4">
+                    <center><h4 class="card-tittle">Licenciamientos</h4></center>
+                    <ul>
+                        <li>-Paquetes de Ofimática: Basíca, Estándar y Premium <br></li>
+                        <li>-Sistemas Operativos para endpoint <br></li>
+                        <li>-Sistemas Operativos para servidores <br></li>
+                        <li>-Software para diseño grafíco <br></li>
+                        <li>-Protección para endpoint <br></li>
+                        <li>-Protección para Servidores<br></li>
+                        <li>-Renovación de licenciamientos varios</li>
+                    </ul>
+                    <img src="imagenes/software-office-01.jpg" class="img-fluid" alt="">
+                </div>
+            </div>
+        </div>
+
+    </div>
+                
+    
+</section>
+
+
+
+<section id="Servicios" class="py-5 bg-dark text-light">
+    <div class="container-lg">
+        <div class="text-center">
+            <h2 class="text-center text-white">Servicios</h2>
+            <p class="text-center text-white">Servicios TI</p>
+        </div>
+    </div>
+    
+    <div class="row my-5 align-items-stretch justify-content-center">
+        <div class="col-8 col-lg-4 col-xl-3">
+            <div class="card bg-dark text-light border card-equal">
+                <div class="card-body py-4">
+                    <h4 class="card-title text-center fs-5">Instalación, mantenimiento y reparación de puntos de red</h4>
+                    <div class="text-center">
+                        <img src="imagenes/redes-el-man.webp" class="img-fluid img-equal" alt="">
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+        <div class="col-8 col-lg-4 col-xl-3">
+            <div class="card bg-dark text-light border card-equal">
+                <div class="card-body py-4">
+                    <h4 class="card-title text-center fs-5">Instalación de dispositivos de control de acceso</h4>
+                    
+                    <div class="text-center">
+                        <img src="imagenes/biometrico.jpeg" class="img-fluid img-equal" alt="gf">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-8 col-lg-4 col-xl-3">
+            <div class="card bg-dark text-light border card-equal">
+                <div class="card-body py-4">
+                    <h4 class="card-title text-center fs-5">Mantenimiento y reparación de equipo de cómputo</h4>
+                    <div class="text-center">
+                        <img src="imagenes/pc-mantenimiento.jpg" class="img-fluid img-equal" alt="fd">
+                    </div>
+                   
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row my-5 align-items-stretch justify-content-center">
+        <div class="col-8 col-lg-4 col-xl-3">
+            <div class="card bg-dark text-light border card-equal">
+                <div class="card-body py-4">
+                    <h4 class="card-title text-center fs-5">Instalación y mantenimiento de sistema de cámaras</h4>
+                    <div class="text-center">
+                        <img src="imagenes/instalacion-camaras.jpg" class="img-fluid img-equal" alt="fd">
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+        <div class="col-8 col-lg-4 col-xl-3">
+            <div class="card bg-dark text-light border card-equal">
+                <div class="card-body py-4">
+                    <h4 class="card-title text-center fs-5">Digitalización de documentos</h4>
+                    <div class="text-center">
+                        <img src="imagenes/digitalizacion-documentos.webp" class="img-fluid img-equal" alt="ds">
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+    
+
+        <div class="container-lg">
+            <div class="text-center">
+                <h2 class="text-center text-white">Servicios Electricos</h2>
+               
+            </div>
+        </div>
+        <div class="row my-5 align-items-stretch justify-content-center">
+            <div class="col-8 col-lg-4 col-xl-3">
+                <div class="card bg-dark text-light border card-equal">
+                    <div class="card-body py-4">
+                        <h4 class="card-title text-center fs-5">Instalación y mantenimiento de planta eléctrica</h4>
+                        <div class="text-center">
+                            <img src="imagenes/Mtto_en_instalaciones_electricas.jpg" class="img-fluid img-equal" alt="IE">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-8 col-lg-4 col-xl-3">
+                <div class="card bg-dark text-light border card-equal">
+                    <div class="card-body py-4">
+                        <h4 class="card-title text-center fs-5">Instalación y mantenimiento de bombas para agua</h4>
+                        <div class="text-center">
+                            <img src="imagenes/bomba-de-agua-scaled.jpg" class="img-fluid img-equal" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-8 col-lg-4 col-xl-3">
+                <div class="card bg-dark text-light border card-equal">
+                    <div class="card-body py-4">
+                        <h4 class="card-title text-center fs-5">Instalación, mantenimiento y reparación de AC</h4>
+                        <div class="text-center">
+                            <img src="imagenes/AIRE2_800x450.jpg" class="img-fluid img-equal" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+</section>
+
+    
+  
+<section class="py-1 bg-light">
+    <div class="download-section ">
+        <h2>Descarga nuestro portafolio aquí:</h2>
+        <a href="imagenes/Portafolio de Soluciones - V1.3.pdf" class="btn-download" download>
+            <i class="fas fa-download"></i> Descargar Portafolio
+        </a>
+        </div>
+</section>
+  
+<!--<iframe src="https://soluserhn.com/wp-content/uploads/2024/11/Portafolio-de-Soluciones-V1.3.pdf"  width="100%" height="800px" style="border:none;"></iframe> -->
+    
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script> 
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+<footer class="footer">
+
+    <div class="footer-row">
+        <div class="footer-links">
+            <h4>Compañia</h4> 
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="Sobrenosotros.html">Sobre Nosotros</a></li>
+            <li><a href="ProductosServicios.html">Productos y Servicios</a></li>
+            <!--<li><a href="https://soluserhn.com/marcas/">Marcas</a></li>    -->     
+            <li><a href="contactanos.html">Contactanos</a></li>
+        </div>
+    
+      
+
+      <div class="footer-links">
+        <h4>Siguenos</h4>
+        <div class="social-link">
+          <a href="https://www.facebook.com/soluserhn"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://api.whatsapp.com/send?phone=50495236381"><i class="fab fa-whatsapp"></i></a>
+          <a href="mailto:ventas@soluserhn.com"><i class="far fa-envelope"></i></a>
+        </div>
+     </div>
+
+     <div class="imagen">
+        <img src="imagenes/logo soluser.png" alt="logo-footer" height="280px" width="200px">
+
+       </div>
+
+    </div>
+
+
+ <div class ="copy">
+  <p>&copy; Soluciones y Servicios HN. Todos los derechos reservados</p> 
+ </div>
+ 
+</footer>
+</html>
